@@ -24,13 +24,13 @@ function verifica()
     if(suma == 3560)
     {
         alert("Felicidades La Clave Es Correcta, Pasa al Siguiente Nivel");
-        window.location.href="https://elblogdeflamer.blogspot.com/p/reto-2a.html";
+        window.location.href="https://elblogdeflamer.github.io/reversing/reto-2a.html";
     }
    
     if(suma==2221)
     {
         alert("Felicidades La Clave Es Correcta, Pasa al Siguiente Nivel");
-        window.location.href="https://elblogdeflamer.blogspot.com/p/reto-2b.html"; 
+        window.location.href="https://elblogdeflamer.github.io/reversing/reto-2b.html"; 
     }
     
 }
