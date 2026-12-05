@@ -39,7 +39,7 @@ function very()
    if(suma1==500 && suma2==120000)
    {
         alert("Espero hayas encontrado una clave ya que copear el link es de lammber");
-        window.location.href="https://elblogdeflamer.blogspot.com/p/reto-2b2.html";
+        window.location.href="https://elblogdeflamer.github.io/reversing/reto-2b2";
    }  
 }
     
