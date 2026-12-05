@@ -3,37 +3,36 @@
 @import "minima";
 
 body {
-  background: #3b4252;
-  color: #eceff4;
+  background: #f4f6f8;
+  color: #24292f;
   font-family: "Consolas", "Courier New", monospace;
 }
-a { color: #a3e4b7; }
-a:hover { color: #d0f5dc; text-decoration: none; }
+a { color: #0969da; }
+a:hover { color: #0550ae; text-decoration: none; }
 
 .site-header {
-  border-top: 4px solid #a3e4b7;
-  border-bottom: 1px solid #5b6578;
+  border-top: 4px solid #0969da;
+  border-bottom: 1px solid #d0d7de;
+  background: #ffffff;
 }
-.site-title, .site-title:visited { color: #a3e4b7; font-weight: bold; }
-.site-nav .page-link { color: #eceff4; }
-.site-footer { border-top: 1px solid #5b6578; }
+.site-title, .site-title:visited { color: #0969da; font-weight: bold; }
+.site-nav .page-link { color: #24292f; }
+.site-footer { border-top: 1px solid #d0d7de; }
 
-h1, h2, h3, h4 { color: #ffffff; }
+h1, h2, h3, h4 { color: #1f2328; }
 
 pre, code {
-  background: #4c566a;
-  border: 1px solid #5b6578;
-  color: #f4f6fa;
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  color: #24292f;
 }
 
 .card {
-  background: #4c566a;
-  border: 1px solid #5b6578;
+  background: #ffffff;
+  border: 1px solid #d0d7de;
   border-radius: 8px;
   padding: 16px 20px;
   margin-bottom: 18px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
 }
-.card:hover { border-color: #a3e4b7; }
-.card h3 { margin: 0 0 4px; }
-.card .fecha { color: #c3cad8; font-size: 13px; }
-.card p { margin: 8px 0 0; }
+.card:hover { border-color:
