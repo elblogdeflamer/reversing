@@ -35,4 +35,7 @@ pre, code {
   margin-bottom: 18px;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
 }
-.card:hover { border-color:
+.card:hover { border-color: #0969da; }
+.card h3 { margin: 0 0 4px; }
+.card .fecha { color: #6e7781; font-size: 13px; }
+.card p { margin: 8px 0 0; }
