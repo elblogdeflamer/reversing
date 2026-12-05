@@ -34,7 +34,7 @@ function very()
     s=digi.charCodeAt(0);
     s+=17;
     u=u[0] + (String.fromCharCode(s)).toLowerCase() + u[2]; 
-    window.location.href="https://elblogdeflamer.blogspot.com/p/reto-"+ u + ".html";
+    window.location.href="https://elblogdeflamer.github.io/reversing/reto-"+ u;
   }
 
 
