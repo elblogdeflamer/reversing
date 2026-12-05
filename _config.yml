@@ -48,4 +48,6 @@ plugins:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
-header_pages: []
+header_pages:
+  - paginas/aviso-01113865919.md
+  - paginas/reto-0.md
