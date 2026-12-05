@@ -3,37 +3,37 @@
 @import "minima";
 
 body {
-  background: white;
-  color: #c9d1d9;
+  background: #1e2430;
+  color: #d5dbe5;
   font-family: "Consolas", "Courier New", monospace;
 }
-a { color: #3fb950; }
-a:hover { color: #7ee787; text-decoration: none; }
+a { color: #4fd18b; }
+a:hover { color: #86efb5; text-decoration: none; }
 
 .site-header {
-  border-top: 4px solid #3fb950;
-  border-bottom: 1px solid #30363d;
+  border-top: 4px solid #4fd18b;
+  border-bottom: 1px solid #3d4659;
 }
-.site-title, .site-title:visited { color: #3fb950; font-weight: bold; }
-.site-nav .page-link { color: #c9d1d9; }
-.site-footer { border-top: 1px solid #30363d; }
+.site-title, .site-title:visited { color: #4fd18b; font-weight: bold; }
+.site-nav .page-link { color: #d5dbe5; }
+.site-footer { border-top: 1px solid #3d4659; }
 
-h1, h2, h3, h4 { color: #f0f6fc; }
+h1, h2, h3, h4 { color: #f2f5fa; }
 
 pre, code {
-  background: #161b22;
-  border: 1px solid #30363d;
+  background: #2a3140;
+  border: 1px solid #3d4659;
   color: #e6edf3;
 }
 
 .card {
-  background: #161b22;
-  border: 1px solid #30363d;
+  background: #2a3140;
+  border: 1px solid #3d4659;
   border-radius: 8px;
   padding: 16px 20px;
   margin-bottom: 18px;
 }
-.card:hover { border-color: #3fb950; }
+.card:hover { border-color: #4fd18b; }
 .card h3 { margin: 0 0 4px; }
-.card .fecha { color: #8b949e; font-size: 13px; }
+.card .fecha { color: #9aa5b8; font-size: 13px; }
 .card p { margin: 8px 0 0; }
