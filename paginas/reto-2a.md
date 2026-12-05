@@ -18,7 +18,7 @@ function very()
         digi= pass.charCodeAt(i)-7;
 		res+=String.fromCharCode(digi);
     }
-    window.location.href="https://elblogdeflamer.blogspot.com/" + res; 
+    window.location.href="https://elblogdeflamer.github.io/reversing/" + res; 
   }
 </script> 
 </center>
