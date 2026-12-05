@@ -23,8 +23,6 @@ title: El Blog de Flamer
 description: Reversing, programación y retos
 baseurl: "/reversing" # the subpath of your site, e.g. /blog
 url: "https://elblogdeflamer.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  jekyll
 
 # Build settings
 theme: minima
