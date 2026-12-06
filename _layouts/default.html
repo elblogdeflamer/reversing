@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+  <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
+  <!-- ============================================================
+       <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4459980274287988"
+     crossorigin="anonymous"></script>
+       ============================================================ -->
+  {% if jekyll.environment == 'production' %}
+  <script async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  {% endif %}
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    <nav class="site-nav">
+      <a href="{{ '/' | relative_url }}">Inicio</a>
+      <a href="{{ '/about/' | relative_url }}">Acerca de</a>
+      <a href="{{ '/contacto/' | relative_url }}">Contacto</a>
+      <a href="{{ '/privacidad/' | relative_url }}">Privacidad</a>
+    </nav>
+  </header>
+
+  <!-- ===== ANUNCIO SUPERIOR (debajo del encabezado) ===== -->
+  {% if jekyll.environment == 'production' %}
+  <div class="ad ad-top">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+         data-ad-slot="1111111111"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+  {% endif %}
+
+  <div class="wrapper">
+
+    <main class="content">
+      {{ content }}
+
+      <!-- ===== ANUNCIO AL FINAL DEL CONTENIDO (solo en posts) ===== -->
+      {% if page.layout == 'post' and jekyll.environment == 'production' %}
+      <div class="ad ad-bottom">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+             data-ad-slot="2222222222"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+      {% endif %}
+    </main>
+
+    <!-- ===== BARRA LATERAL CON ANUNCIO ===== -->
+    <aside class="sidebar">
+      {% if jekyll.environment == 'production' %}
+      <div class="ad ad-sidebar">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+             data-ad-slot="3333333333"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+      {% endif %}
+    </aside>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; {{ 'now' | date: "%Y" }} {{ site.title | escape }}. Todos los derechos reservados.</p>
+    <p><a href="{{ '/privacidad/' | relative_url }}">Política de privacidad</a></p>
+  </footer>
+
+  <style>
+    /* Estilos mínimos; muévelos a tu CSS si prefieres */
+    body { font-family: system-ui, sans-serif; margin: 0; line-height: 1.6; color: #222; }
+    .site-header, .site-footer { padding: 1rem 1.5rem; background: #f5f5f5; }
+    .site-header { display: flex; justify-content: space-between; align-items: center; }
+    .site-title { font-weight: 700; text-decoration: none; color: inherit; }
+    .site-nav a { margin-left: 1rem; text-decoration: none; }
+    .wrapper { display: flex; gap: 2rem; max-width: 1100px; margin: 1.5rem auto; padding: 0 1rem; }
+    .content { flex: 1; min-width: 0; }
+    .sidebar { width: 300px; }
+    .ad { margin: 1.5rem auto; text-align: center; overflow: hidden; }
+    @media (max-width: 800px) {
+      .wrapper { flex-direction: column; }
+      .sidebar { width: 100%; }
+    }
+  </style>
+
+</body>
+</html>
